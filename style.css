@@ -1,0 +1,51 @@
+
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Button Styling */
+#generate {
+    padding: 15px 25px;
+    background-color: #ff6b81;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+#generate:hover {
+    background-color: #e84362;
+    transform: scale(1.05);
+}
+
+/* Fact Display */
+#factsShow,
+#factshow {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: white;
+    color: #444;
+    font-size: 18px;
+    line-height: 1.6;
+    border-radius: 12px;
+    max-width: 400px;
+    min-height: 60px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    text-align: center;
+}
